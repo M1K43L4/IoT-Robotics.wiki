@@ -20,8 +20,9 @@ We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 com
 
 3)Approaches/Methods
 4)Workflow
-5)Circuit Diagram.-
 
+5)Circuit Diagram.-
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-2/Documentation/Circuit%20Diagram.png)
 
 6)Parameters
 None.
