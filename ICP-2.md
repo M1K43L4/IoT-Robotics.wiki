@@ -2,7 +2,10 @@ ICP 2
 Tarik Salay edited this page 5 minutes ago · 3 revisions
 Welcome to the CS-490-5/IoT-Robotics Wiki
 1)Introduction
-This is the second project for group which includes Tarik Salay, Mikaela Cubon, and Osama Alhaiki. GitHub Link
+This is the second project for group which includes 
+Tarik Salay: https://github.com/tariksalay
+Mikaela Cubon : https://github.com/M1K43L4
+Osama Alhaiki: https://github.com/oalhaiki
 
 2)Objectives
 These project consisted of three parts and a bonus part as follow below:
