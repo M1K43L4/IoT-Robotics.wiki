@@ -1,5 +1,4 @@
 ICP 2
-Tarik Salay edited this page 5 minutes ago · 3 revisions
 Welcome to the CS-490-5/IoT-Robotics Wiki
 1)Introduction
 This is the second project for group which includes 
