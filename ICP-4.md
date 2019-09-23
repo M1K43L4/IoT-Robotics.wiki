@@ -13,7 +13,7 @@ We used a bread board to connect the LED and Bluetooth sensor to the Arduino, an
 We divided the work load into all members of group, we couldn't finish all the project in class since this was a short class, but we manage to finish the project at our homes. In overall, it was an easy project, and we were able to finish all the objectives of this project
 
 5)Circuit Diagram.-
-
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-4/Documentation/Circuit%20Diagram.png)
 
 6)Parameters
 None.
