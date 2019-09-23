@@ -20,8 +20,13 @@ ICP Bonus Points: •When there is no finger on the pulse sensor the reading sho
 3)Approaches/Methods
 We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 components required resistors to adjust the amps from the 5V power source ( 270 Ohm resistors for the LEDs, and 10 KOhm resistors for the switch).
 
-3)Approaches/Methods
 4)Workflow
+- wire the heartbeat sensor, make sure it is on.
+- wire the lcd. 
+- confirm lcd displays a heartbeat
+- wire the wifi module, confirm connection
+- transfer hearbeat sensor data through the wifi module
+- collect ehe hearbeat sensor data through thinkspeak
 
 5)Circuit Diagram.-
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-2/Documentation/Circuit%20Diagram.png)
