@@ -27,7 +27,7 @@ We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 com
 None.
 
 7)Evaluation
-1
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-2/Documentation/Image%201.jpg)
 
 8)Conclusion
 I have used LEDs once or twice before for simple applications, but I never really knew what I was doing, and since so many projects on instructables use LEDs, I thought I might as well teach myself and post about it too. I did not even know which one was positive and negative. The beginning was pretty easy, we made the connections like we did last week. We checked internet to see how we can solve the problem with wifi connection, and saw some codes online for the Arduino.
