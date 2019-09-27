@@ -15,8 +15,21 @@ Osama Alhaiki: https://github.com/oalhaiki
 - [NodeRed Guide](http://noderedguide.com/)
 
 4)Workflow & Evaluation
-
+- Switch Node: A random number generator
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-6/Documentation/Screenshot%20(9).png)
+- Change Node: Change the contents of a message
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-6/Documentation/Screenshot%20(7).png)
+- Range Node: Scale some values 
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-6/Documentation/Screenshot%20(8).png)
+-RBE (Report by Exception Node): Block unless value changes
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-6/Documentation/Screenshot%20(10).png)
+- Http Input & Output nodes: Send info to a webpage
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-6/Documentation/Screenshot%20(11).png)
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-6/Documentation/Screenshot%20(12).png)
+- File Node: Send a file's contents to a webpage
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-6/Documentation/Screenshot%20(14).png)
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-6/Documentation/Screenshot%20(13).png)
 
 
 5)Conclusion
-This ICP was significantly easier than the others, due to the focus on software instead of hardware. It has been the first ICP since the first that we were able to fully complete.
+This ICP further developed our understanding of node red. We were able to complete all the tasks on this ICP, outside of combining them into a giant flow. 
