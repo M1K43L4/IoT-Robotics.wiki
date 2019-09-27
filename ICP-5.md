@@ -21,15 +21,20 @@ The first part was to get familiar with using node red, to understand how the so
 Once familiar with the software, the first flow built was one to show the weather on the node-red screen, without interacting with any websites, to ensure it worked.
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-5/Documentation/Screenshot%20(3).png)
 
+An API Key from [Open Weather](https://home.openweathermap.org/users/sign_in) was used in order to get weather info.
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-5/Documentation/Screenshot%20(6).png)
+
 - Editing the flow
 The flows built for the email and twitter updates were very similar, with a function node being added in.
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-5/Documentation/Screenshot%20(4).png)
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-5/Documentation/Screenshot%20(5).png)
 
 
+
 5)Evaluation
 Images of our final outcome
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-5/Documentation/Screenshot%20(1).png)
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-5/Documentation/Screenshot%20(2).png)
 
-
-7)Conclusion
-We had to change the code, each pinmode was a diffent bulb and by setting their value HIGH or LOW you can turn them on or off. So, first I made the red bulb high rest low, delay for some time, yellow and finally green for the same thing. Last part was to make it go forever because it was stopping after going once. After adding start and goto start it was running as a loop.
+6)Conclusion
+This ICP was significantly easier than the others, due to the focus on software instead of hardware. It has been the first ICP since the first that we were able to fully complete.
