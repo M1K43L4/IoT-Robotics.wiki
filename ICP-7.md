@@ -29,7 +29,7 @@ Circuit Diagrams
 
 Videos
 
-
+[Traffic Signals](https://www.youtube.com/watch?v=CXVhB6wqZX0&feature=youtu.be)
 
 Parameters:
 We had to code in a language we were not familiar with.
