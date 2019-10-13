@@ -31,11 +31,11 @@ Videos
 
 
 
-Parameters
+Parameters:
 We had to code in a language we were not familiar with.
 
-Evaluation & Discussion
+Evaluation & Discussion:
 Most of our time was spent figuring out how to write the traffic light code and how to upload the code to the Node RED website.
 
-Conclusion
+Conclusion:
 We were able to make a temperature converter and a flow to control LED lights.
