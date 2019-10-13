@@ -1,5 +1,5 @@
 ICP 7
-md56n edited this page 10 hours ago · 3 revisions
+
 Introduction
 We used Node RED to create a temperature converter, and Node Red and an Arduino to simulate a traffic light
 
