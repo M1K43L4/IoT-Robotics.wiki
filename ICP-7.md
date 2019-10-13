@@ -1,12 +1,12 @@
 ICP 7
 
-Introduction
+* Introduction:
 We used Node RED to create a temperature converter, and Node Red and an Arduino to simulate a traffic light
 
-Objectives
+* Objectives:
 Build a flow on Node RED to convert temperature from Celsius to Fahrenheit. Build a flow on Node RED to control LED lights from an Arduino.
 
-Methods and Workflow
+* Methods and Workflow:
 Write a function that converts Celsius temperature to Fahrenheit. 
 
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-7/Documentation/Converter%20Function.png)
@@ -24,17 +24,17 @@ Use a switch and the function node to control the Arduino.
 
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-7/Documentation/Flow%20Diagram.png)
 
-Circuit Diagrams
+* Circuit Diagrams:
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-7/Documentation/Circuit%20Diagram%20(1).png)
 
-Videos
+* Videos:
 
 [Traffic Signals](https://www.youtube.com/watch?v=CXVhB6wqZX0&feature=youtu.be)
 
-Parameters:
+* Parameters:
 We had to code in a language we were not familiar with.
 
-Evaluation & Discussion:
+* Evaluation & Discussion:
 Most of our time was spent figuring out how to write the traffic light code and how to upload the code to the Node RED website.
 
 Conclusion:
