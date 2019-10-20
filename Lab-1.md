@@ -6,11 +6,17 @@ Lab 1 goal is to connect the Arduino to the io.adafruit.com website. Will upload
 
 **Hardware Used**
 * Aduino Uno with board and usb connection to a laptop
-* LCD Display x1
-* Esp8266-01 wifi module x1
-* Pulse Sensor x1
+* LCD Display 
+* Esp8266-01 wifi module 
+* Pulse Sensor 
 * Dust Sensor
 * Light Sensor
 * UV Sensor
 * Temperature Sensor
 * Barometer
+
+**Software Used**
+* Arduino IO
+* Python
+* IO.adafruit.com
+* thingspeak.com
