@@ -20,3 +20,8 @@ Lab 1 goal is to connect the Arduino to the io.adafruit.com website. Will upload
 * Python
 * IO.adafruit.com
 * thingspeak.com
+
+**Workflow and Methods**
+The first step was to get the wifi module working. This was a challenge, as the module was not very stable.
+We wrote code to test the wifi module.
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/Lab-1/Documentation/Screenshot%20(16).png)
