@@ -1,6 +1,6 @@
 **Introduction**
 This is the wiki for Lab 1 for team 2 IoT.
-Link to videos: [Temperature Sensor](https://github.com/M1K43L4/IoT-Robotics/blob/master/Lab-1/Documentation/Temp_Sensor.mp4) ; 
+Link to videos: [Temperature Sensor](https://www.youtube.com/watch?v=hFQ1O4iWkIw&feature=youtu.be) ; 
 [Light Sensor](https://github.com/M1K43L4/IoT-Robotics/blob/master/Lab-1/Documentation/Light_sensor.mp4) ; 
 [Weather Station](https://www.youtube.com/watch?v=Kqu2jLuD5gQ&feature=youtu.be)
 Lab 1 goal is to connect the Arduino to the io.adafruit.com website. Will upload various sensor data to the website so it can be displayed nicely. It is also to be displayed in the MIT inventor app, along with warning notifications whenever a sensor identifies dangerous data.
