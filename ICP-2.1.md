@@ -6,8 +6,8 @@ The goal is to use tensorflow to create an android app that will
 2. identify sounds with an audio sensor
 
 * Objectives:
-- Download tensorflow and develop machine learning app that will identify the topics
-- Set up raspberry pi to use camera and detect audio
+-- Download tensorflow and develop machine learning app that will identify the topics
+-- Set up raspberry pi to use camera and detect audio
 
 * Methods and Workflow:
 (NOTE: there is a word document holding all issues and resource material)
