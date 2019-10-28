@@ -10,7 +10,7 @@ The goal is to use tensorflow to create an android app that will
 -- Set up raspberry pi to use camera and detect audio
 
 * Methods and Workflow:
-(NOTE: there is a word document holding all issues and resource material)
+(NOTE: there is a word document holding all issues and resource material in our ICP files)
 [tutorial](https://omid.al/posts/2017-02-20-Tutorial-Build-Your-First-Tensorflow-Android-App/)
 - downloaded pip, virtualenv, and tensorflow onto python
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-2.1/Documentation/show_version.png)
