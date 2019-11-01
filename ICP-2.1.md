@@ -1,8 +1,8 @@
 **PARTS DONE -
-Mikaela: Wiki, Raspberry Pi, Building Tensorflow model
-Dawn: Image Identification, Android Studio App with tensorflow
-Abdullah:
-Osama:
+Mikaela: Wiki, Raspberry Pi, Building Tensorflow model  
+Dawn: Image Identification, Android Studio App with tensorflow  
+Abdullah:  
+Osama:  
 
 ICP 2.1
 
