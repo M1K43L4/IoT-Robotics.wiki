@@ -40,5 +40,9 @@ The goal is as follows:
 - got the python script written  
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-Mod2L3/Documentation/Screenshot%20(43).png)0
 - ran the twitterbot for the first time to post a text tweet  
-![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-Mod2L3/Documentation/Screenshot%20(42).png)
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-Mod2L3/Documentation/Screenshot%20(42).png)  
+- modified the code to be able to post an image tweet  
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-Mod2L3/Documentation/Screenshot%20(46).png)
+- successfully posted an image tweet  
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-Mod2L3/Documentation/Screenshot%20(45).png)
 * Evaluation and Discussion:
