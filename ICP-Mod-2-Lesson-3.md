@@ -20,6 +20,14 @@ The goal is as follows:
  4.Send image from Arduino to raspberry and then to twitter. 
 
 * Objectives:
+-- Connect Raspberry Pi to the internet (failed with Pi 3B+, succeeded with new Raspberry pi 4)  
+-- Download necessary additions for twython and write Code for twitterbot  
+-- Create new twitter development app for twitterbot  
+-- Post tweet with Raspberry  (Text)  
+-- Post tweet with Raspberry (Image)  
+-- Connect Raspberry to arduino  
+-- Post tweet with Arduino (Text)  
+-- Post tweet with Arduino (Image)  
 
 * Methods and Workflow:
 * Evaluation and Discussion:
