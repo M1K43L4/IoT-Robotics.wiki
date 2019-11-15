@@ -8,6 +8,7 @@ ICP 2.3
 
 * Introduction:
 The goal is as follows:  
+
  Part –1: Send tweet from raspberry pi using:  
  a.Text and  
  b.Image  
