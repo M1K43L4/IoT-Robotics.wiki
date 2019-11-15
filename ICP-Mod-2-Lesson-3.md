@@ -1,6 +1,6 @@
 **PARTS DONE -  
-Mikaela: Wiki, Raspberry Pi, Tweet 
-Dawn: Code
+Mikaela: Wiki, Raspberry Pi, Twitter App, TwitterBot usage  
+Dawn: Code  
 Abdullah:  
 Osama:  
 
