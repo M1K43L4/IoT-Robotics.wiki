@@ -45,4 +45,10 @@ The goal is as follows:
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-Mod2L3/Documentation/Screenshot%20(46).png)
 - successfully posted an image tweet  
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-Mod2L3/Documentation/Screenshot%20(45).png)
+
+**Part 2**  
+- connected esp8266 wifi module to arduino  
+![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-Mod2L3/Documentation/Screenshot%20(47).png)
+
+
 * Evaluation and Discussion:
