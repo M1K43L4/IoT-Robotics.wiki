@@ -51,4 +51,5 @@ The goal is as follows:
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-Mod2L3/Documentation/Screenshot%20(47).png)
 
 
-* Evaluation and Discussion:
+* Evaluation and Discussion:  
+Most of this ICP was a success. Was unable to figure out how to connect the arduino to the raspberry in order to post a tweet. Part 1 of the ICP was completed in full.
