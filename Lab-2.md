@@ -33,6 +33,8 @@ https://stackoverflow.com/questions/54916400/speech-to-text-in-python-with-a-wav
 none
 
 **Evaluation and Discussion:  
+the hardest part was figuring out how to get the program to not search for words within words, like "is" within "this"
 
 
 **Conclusion:  
+Overall was a nice review of string manipulation
